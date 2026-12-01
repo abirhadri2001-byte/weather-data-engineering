@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Projet weather-data-engineering
+.env
+credentials/
+*.key.json
+data/raw/*
+data/processed/*
+data/curated/*
+!data/**/.gitkeep
+.vscode/
