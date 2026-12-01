@@ -9,3 +9,14 @@ Python, Open-Meteo API, Apache Airflow, PySpark, Docker, BigQuery, SQL
 
 ## Attribution
 Weather data by Open-Meteo.com
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Open-Meteo API] --> B[Python : extraction]
+    B --> C[Airflow : orchestration]
+    C --> D[PySpark : nettoyage et transformation]
+    D --> E[Data Lake : fichiers Parquet]
+    E --> F[BigQuery : data warehouse]
+    F --> G[SQL et dashboard]
+```
