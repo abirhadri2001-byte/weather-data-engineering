@@ -26,3 +26,6 @@ CITIES = {
     "Paris": {"latitude": 48.85, "longitude": 2.35},
     "Londres": {"latitude": 51.51, "longitude": -0.13},
 }
+# Robustesse des appels API
+MAX_RETRIES = 3
+RETRY_WAIT_SECONDS = 5
