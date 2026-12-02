@@ -20,3 +20,10 @@ flowchart TD
     E --> F[BigQuery : data warehouse]
     F --> G[SQL et dashboard]
 ```
+## Avancement
+- [x] Extraction des données Open-Meteo (4 villes)
+- [x] Retry, logs et validation des réponses
+- [x] Tests unitaires
+- [ ] Transformation PySpark
+- [ ] Orchestration Airflow
+- [ ] Chargement BigQuery
